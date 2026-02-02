@@ -4,8 +4,8 @@ export default defineConfig({
     build: {
         lib: {
             entry: 'src/index.ts',
-            name: 'GeoJSONToWKT',
-            fileName: 'geojson-to-wkt',
+            name: 'GeoJSONToKML',
+            fileName: 'geojson-to-kml',
             formats: ['es']
         }
     }

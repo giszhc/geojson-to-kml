@@ -1,6 +1,6 @@
 {
   "name": "@giszhc/geojson-to-kml",
-  "version": "0.0.3",
+  "version": "0.0.1",
   "type": "module",
   "files": [
     "dist",
@@ -30,7 +30,11 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "@types/geojson": "^7946.0.16",
     "typescript": "~5.9.3",
     "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "strxml": "^1.0.0"
   }
 }

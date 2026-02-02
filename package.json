@@ -1,0 +1,36 @@
+{
+  "name": "@giszhc/geojson-to-kml",
+  "version": "0.0.3",
+  "type": "module",
+  "files": [
+    "dist",
+    "types"
+  ],
+  "module": "dist/geojson-to-kml.js",
+  "types": "types/index.d.ts",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/giszhc/geojson-to-kml.git"
+  },
+  "bugs": {
+    "url": "https://github.com/giszhc/geojson-to-kml/issues"
+  },
+  "keywords": [
+    "geojson",
+    "kml"
+  ],
+  "homepage": "https://github.com/giszhc/geojson-to-kml#readme",
+  "scripts": {
+    "dev": "vite",
+    "build:types": "tsc -p tsconfig.build.json",
+    "build": "pnpm run build:types && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  }
+}

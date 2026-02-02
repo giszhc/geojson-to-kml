@@ -1,5 +1,5 @@
-import strXML from 'strxml';
-const { tag, encode } = strXML;
+import {tag, encode} from "./helper";
+
 import type {GeoJSON, Geometry, Position, Feature, FeatureCollection} from 'geojson';
 
 // 定义选项接口
@@ -27,7 +27,7 @@ const defaultOptions: Required<ToKMLOptions> = {
  * @param geojson GeoJSON 数据
  * @param options 配置选项
  */
-export default function toKML(geojson: GeoJSON, options?: ToKMLOptions): string {
+function toKML(geojson: GeoJSON, options?: ToKMLOptions): string {
     const opts = {...defaultOptions, ...options};
 
     return '<?xml version="1.0" encoding="UTF-8"?>' +
@@ -38,6 +38,8 @@ export default function toKML(geojson: GeoJSON, options?: ToKMLOptions): string 
                 root(geojson, opts)
             ), [['xmlns', 'http://www.opengis.net/kml/2.2']]);
 }
+
+export default toKML;
 
 function feature(options: Required<ToKMLOptions>, styleHashesArray: string[]) {
     return function (f: Feature | any): string {
